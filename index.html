@@ -1,0 +1,1537 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <meta name="theme-color" content="#071b3a">
+  <meta name="description" content="Invitación formal a la Graduación de Primaria de Adriána Zamira Avalos Salinas.">
+  <title>Invitación de Graduación · Adriána Zamira</title>
+  
+  <!-- Tipografías elegantes para invitaciones formales -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;600;700;800&family=Great+Vibes&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy-deep: #051329;
+      --navy: #0a1f44;
+      --navy-light: #163265;
+      --gold-light: #fff3b0;
+      --gold-primary: #d4af37;
+      --gold-rich: #c89632;
+      --gold-dark: #8b6214;
+      --cream: #faf7f2;
+      --card-bg: rgba(16, 44, 87, 0.75);
+      --text-dark: #1b263b;
+      --text-muted: #5e6b7e;
+      --gold-border: rgba(212, 175, 55, 0.45);
+      --gold-glow: 0 0 25px rgba(212, 175, 55, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      background-color: var(--navy-deep);
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Clases de tipografía llamativa */
+    .font-script { font-family: 'Great Vibes', cursive; }
+    .font-calligraphy { font-family: 'Alex Brush', cursive; }
+    .font-royal { font-family: 'Cinzel Decorative', serif; }
+    .font-serif { font-family: 'Cinzel', serif; }
+    .font-playfair { font-family: 'Playfair Display', serif; }
+
+    /* Efectos de texto en oro metálico */
+    .text-gold {
+      background: linear-gradient(135deg, #fff7c2 0%, #e5bd57 30%, #fbf3cc 50%, #b8860b 80%, #ffd700 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
+    }
+    .text-gold-subtle { color: #e5bd57; }
+
+    /* ----------------------------------------------------
+       PORTADA INICIAL (SOBRE DE PRESENTACIÓN FORMAL)
+       ---------------------------------------------------- */
+    .cover-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at center, rgba(16, 44, 87, 0.94) 0%, rgba(5, 19, 41, 0.98) 100%);
+      padding: 16px;
+      text-align: center;
+      color: white;
+      transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      overflow-y: auto;
+    }
+    .cover-screen.opened {
+      opacity: 0;
+      transform: scale(1.06);
+      pointer-events: none;
+    }
+
+    .cover-card {
+      position: relative;
+      max-width: 480px;
+      width: 100%;
+      background: linear-gradient(150deg, rgba(10, 31, 68, 0.92), rgba(5, 19, 41, 0.98));
+      border: 2px solid var(--gold-primary);
+      border-radius: 24px;
+      padding: clamp(24px, 5vw, 36px) clamp(16px, 4vw, 28px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75), 0 0 35px rgba(212, 175, 55, 0.3);
+      backdrop-filter: blur(10px);
+      margin: auto;
+    }
+    .cover-card::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px dashed rgba(212, 175, 55, 0.35);
+      border-radius: 18px;
+      pointer-events: none;
+    }
+
+    /* Esquinas decorativas */
+    .corner-dec {
+      position: absolute;
+      font-size: 1rem;
+      color: var(--gold-primary);
+      opacity: 0.8;
+    }
+    .tl { top: 12px; left: 14px; }
+    .tr { top: 12px; right: 14px; }
+    .bl { bottom: 12px; left: 14px; }
+    .br { bottom: 12px; right: 14px; }
+
+    /* Imagen de presentación: El Sobre */
+    .envelope-container {
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto 16px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(212, 175, 55, 0.6);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), 0 0 25px rgba(212, 175, 55, 0.3);
+      background: #081a38;
+      animation: envelopeFloat 4s ease-in-out infinite alternate;
+    }
+    .envelope-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    @keyframes envelopeFloat {
+      0% { transform: translateY(0px); box-shadow: 0 10px 30px rgba(0,0,0,0.6), 0 0 20px rgba(212, 175, 55, 0.25); }
+      100% { transform: translateY(-8px); box-shadow: 0 16px 36px rgba(0,0,0,0.7), 0 0 30px rgba(212, 175, 55, 0.45); }
+    }
+
+    .cover-pre {
+      font-size: clamp(0.72rem, 2.5vw, 0.82rem);
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #f7e09b;
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+    .cover-title {
+      font-size: clamp(2.3rem, 8vw, 3.8rem);
+      line-height: 1.1;
+      margin: 4px 0 6px;
+    }
+    .cover-name {
+      font-size: clamp(1.8rem, 6.5vw, 2.8rem);
+      line-height: 1.15;
+      margin: 2px 0 6px;
+    }
+    .cover-desc {
+      font-size: clamp(0.85rem, 2.8vw, 0.94rem);
+      color: #d8e2ef;
+      font-weight: 300;
+      max-width: 380px;
+      margin: 10px auto 22px;
+      line-height: 1.55;
+    }
+
+    /* Botón abrir invitación */
+    .btn-open-lux {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 290px;
+      padding: 15px 24px;
+      font-family: 'Cinzel', serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #0b1a33;
+      background: linear-gradient(135deg, #fff1a6 0%, #e0b246 50%, #c49129 100%);
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(212, 175, 55, 0.5), 0 0 20px rgba(255, 241, 166, 0.35);
+      transition: all 0.3s ease;
+      overflow: hidden;
+    }
+    .btn-open-lux:hover, .btn-open-lux:active {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 14px 34px rgba(212, 175, 55, 0.65), 0 0 30px rgba(255, 241, 166, 0.6);
+    }
+    .btn-open-lux::after {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -60%;
+      width: 40%;
+      height: 200%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.7), transparent);
+      transform: rotate(25deg);
+      animation: shineSweep 3.5s infinite;
+    }
+    @keyframes shineSweep {
+      0% { left: -60%; }
+      30%, 100% { left: 140%; }
+    }
+
+    /* ----------------------------------------------------
+       CONTENEDOR PRINCIPAL DE LA INVITACIÓN
+       ---------------------------------------------------- */
+    .main-invitation {
+      position: relative;
+      background: radial-gradient(circle at 50% 10%, #0d2757 0%, #051329 80%);
+      color: #ffffff;
+      min-height: 100vh;
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+    }
+    .main-invitation.visible {
+      opacity: 1;
+    }
+
+    /* Barra superior fija */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(5, 19, 41, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+      padding: 10px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .topbar-brand {
+      font-size: 1.3rem;
+      font-family: 'Great Vibes', cursive;
+      color: var(--gold-light);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .topbar-music-btn {
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-light);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.3s ease;
+    }
+    .sound-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 11px;
+    }
+    .sound-bars span {
+      width: 2.5px;
+      background: var(--gold-primary);
+      border-radius: 2px;
+      animation: soundBarAnim 1s ease infinite alternate;
+    }
+    .sound-bars span:nth-child(1) { height: 4px; animation-delay: 0.1s; }
+    .sound-bars span:nth-child(2) { height: 9px; animation-delay: 0.3s; }
+    .sound-bars span:nth-child(3) { height: 6px; animation-delay: 0.2s; }
+    .sound-bars span:nth-child(4) { height: 11px; animation-delay: 0.4s; }
+    .topbar-music-btn.paused .sound-bars span {
+      animation: none;
+      height: 3px;
+    }
+
+    /* ----------------------------------------------------
+       SECCIÓN: LA GRADUADA (FOTO Y FRASES DE HONOR)
+       ---------------------------------------------------- */
+    .spotlight-section {
+      position: relative;
+      padding: clamp(35px, 6vw, 65px) 16px clamp(35px, 5vw, 60px);
+      text-align: center;
+    }
+    .spotlight-container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .honor-subtitle {
+      font-size: clamp(0.72rem, 2.5vw, 0.88rem);
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #edd188;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .honor-title {
+      font-size: clamp(2.5rem, 8vw, 4.8rem);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+    .honor-school {
+      font-size: clamp(0.85rem, 2.8vw, 1.1rem);
+      color: #cbd5e1;
+      letter-spacing: 0.08em;
+      margin-bottom: 24px;
+    }
+
+    /* Tarjeta formal de la Graduada */
+    .graduate-hero-card {
+      background: linear-gradient(160deg, rgba(22, 50, 101, 0.8), rgba(7, 27, 58, 0.94));
+      border: 2px solid var(--gold-primary);
+      border-radius: 28px;
+      padding: clamp(20px, 4vw, 40px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65), 0 0 35px rgba(212, 175, 55, 0.25);
+      position: relative;
+    }
+    .graduate-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: clamp(20px, 4vw, 40px);
+      align-items: center;
+      text-align: left;
+    }
+
+    /* Marco formal para la foto de Adriána */
+    .graduate-photo-frame {
+      position: relative;
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto;
+    }
+    .toga-badge-ornament {
+      position: absolute;
+      top: -16px;
+      right: -16px;
+      width: 66px;
+      height: 66px;
+      background: radial-gradient(circle, rgba(16, 44, 87, 0.95), rgba(5, 19, 41, 0.98));
+      border: 2px solid var(--gold-primary);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6), 0 0 15px rgba(212, 175, 55, 0.4);
+      z-index: 5;
+      padding: 6px;
+      animation: togaPulse 4s ease-in-out infinite alternate;
+    }
+    .toga-badge-ornament img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+    }
+    @keyframes togaPulse {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(-4px) rotate(4deg); }
+    }
+    .photo-gold-border {
+      border-radius: 24px;
+      padding: 6px;
+      background: linear-gradient(135deg, #ffd700, #b8860b, #fff1a6, #c89632);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), 0 0 30px rgba(212, 175, 55, 0.4);
+    }
+    .photo-gold-border img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      height: auto;
+      object-fit: contain;
+      object-position: center bottom;
+      border-radius: 18px;
+      display: block;
+      background: #FAF6EE radial-gradient(circle at 50% 36%, #fffdf9 0%, #FAF6EE 52%, #F2E8DE 100%);
+      box-shadow: inset 0 0 20px rgba(212, 175, 55, 0.08);
+      padding: 16px 12px 10px;
+    }
+
+    .graduate-info {
+      color: #f1f5f9;
+    }
+    .graduate-badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(212, 175, 55, 0.18);
+      border: 1px solid var(--gold-primary);
+      color: var(--gold-light);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .graduate-name-banner {
+      font-size: clamp(2.3rem, 6.5vw, 3.6rem);
+      line-height: 1.05;
+      margin-bottom: 4px;
+    }
+    .graduate-surname {
+      font-size: clamp(1.2rem, 3.8vw, 1.9rem);
+      font-family: 'Cinzel', serif;
+      letter-spacing: 0.12em;
+      color: #edd188;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .graduate-quote-box {
+      background: rgba(5, 19, 41, 0.7);
+      border-left: 3px solid var(--gold-primary);
+      border-radius: 0 14px 14px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+    }
+    .graduate-quote-box p {
+      font-size: clamp(0.95rem, 2.5vw, 1.15rem);
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      color: #fff9e6;
+      line-height: 1.55;
+    }
+    .graduate-words {
+      font-size: 0.92rem;
+      color: #d1d9e6;
+      line-height: 1.7;
+      margin-bottom: 10px;
+      font-weight: 300;
+    }
+
+    /* ----------------------------------------------------
+       CUENTA REGRESIVA SOLEMNE Y ACTIVA
+       ---------------------------------------------------- */
+    .countdown-section {
+      background: linear-gradient(180deg, rgba(7, 27, 58, 0.92), rgba(5, 19, 41, 0.98));
+      padding: 50px 16px;
+      border-top: 1px solid rgba(212, 175, 55, 0.25);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      text-align: center;
+    }
+    .countdown-box-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: clamp(8px, 2.5vw, 16px);
+      max-width: 620px;
+      margin: 24px auto 16px;
+    }
+    .time-unit-card {
+      background: linear-gradient(145deg, rgba(16, 44, 87, 0.9), rgba(7, 27, 58, 0.95));
+      border: 2px solid var(--gold-primary);
+      border-radius: 16px;
+      padding: clamp(12px, 3vw, 18px) 6px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), inset 0 0 12px rgba(212, 175, 55, 0.15);
+    }
+    .time-unit-card strong {
+      display: block;
+      font-size: clamp(1.7rem, 5vw, 3rem);
+      font-family: 'Cinzel', serif;
+      color: #fff4bd;
+      line-height: 1;
+      margin-bottom: 4px;
+      text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    }
+    .time-unit-card span {
+      display: block;
+      font-size: clamp(0.65rem, 2vw, 0.72rem);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #d1d9e6;
+      font-weight: 600;
+    }
+    .countdown-date-note {
+      font-size: clamp(0.85rem, 2.8vw, 0.98rem);
+      color: #edd188;
+      letter-spacing: 0.08em;
+      margin-top: 14px;
+      font-weight: 500;
+    }
+
+    /* ----------------------------------------------------
+       SECCIÓN: PROGRAMA (DETALLES DEL EVENTO)
+       ---------------------------------------------------- */
+    .events-details-section {
+      padding: 60px 16px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .section-header-centered {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .section-eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #e5bd57;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .section-heading-gold {
+      font-size: clamp(2rem, 5.5vw, 3rem);
+      margin-bottom: 8px;
+      line-height: 1.15;
+    }
+    .section-divider-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--gold-primary);
+      font-size: 1rem;
+      margin: 8px auto;
+    }
+    .section-divider-ornament::before,
+    .section-divider-ornament::after {
+      content: "";
+      width: 40px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+    }
+
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+    .event-card-lux {
+      background: linear-gradient(160deg, rgba(16, 44, 87, 0.8), rgba(7, 27, 58, 0.94));
+      border: 2px solid rgba(212, 175, 55, 0.5);
+      border-radius: 22px;
+      padding: 26px 20px;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+      position: relative;
+      overflow: hidden;
+    }
+    .event-card-lux::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #b8860b, #ffd700, #b8860b);
+    }
+    .event-card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .event-icon-circle {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: rgba(212, 175, 55, 0.2);
+      border: 2px solid var(--gold-primary);
+      display: grid;
+      place-items: center;
+      font-size: 1.4rem;
+      color: var(--gold-light);
+      flex-shrink: 0;
+    }
+    .event-card-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      color: var(--gold-light);
+      line-height: 1.2;
+    }
+    .event-card-body p {
+      color: #e2e8f0;
+      margin-bottom: 10px;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+    .event-card-body strong {
+      color: #ffd700;
+      font-weight: 600;
+    }
+
+    /* ----------------------------------------------------
+       SECCIÓN: PADRES, PADRINO Y COLEGIO DE HONOR
+       ---------------------------------------------------- */
+    .family-section {
+      background: linear-gradient(180deg, #051329 0%, #0d2757 50%, #051329 100%);
+      padding: 55px 16px;
+      border-top: 1px solid rgba(212, 175, 55, 0.25);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .family-container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .family-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+    .family-card-lux {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 18px;
+      padding: 22px 16px;
+      text-align: center;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    }
+    .family-role-label {
+      font-size: 0.74rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #edd188;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 10px;
+    }
+    .family-person-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      color: #ffffff;
+      line-height: 1.45;
+    }
+
+    /* ----------------------------------------------------
+       SECCIÓN: UBICACIÓN Y MAPA
+       ---------------------------------------------------- */
+    .location-section {
+      padding: 55px 16px;
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .location-card {
+      background: linear-gradient(150deg, rgba(16, 44, 87, 0.85), rgba(5, 19, 41, 0.95));
+      border: 2px solid var(--gold-primary);
+      border-radius: 24px;
+      padding: clamp(28px, 5vw, 36px) clamp(16px, 4vw, 24px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), 0 0 25px rgba(212, 175, 55, 0.2);
+    }
+    .location-name {
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+      margin-bottom: 8px;
+    }
+    .location-address {
+      font-size: 0.98rem;
+      color: #e2e8f0;
+      margin-bottom: 22px;
+    }
+    .btn-maps {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      background: transparent;
+      border: 2px solid var(--gold-primary);
+      color: var(--gold-light);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      transition: all 0.3s ease;
+    }
+    .btn-maps:hover {
+      background: var(--gold-primary);
+      color: #051329;
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+    }
+
+    /* ----------------------------------------------------
+       CONFIRMACIÓN DE ASISTENCIA INTERACTIVA (RSVP)
+       ---------------------------------------------------- */
+    .rsvp-section {
+      background: radial-gradient(circle at center, rgba(16, 44, 87, 0.96) 0%, rgba(5, 19, 41, 1) 100%);
+      padding: 65px 16px;
+      border-top: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    .rsvp-container {
+      max-width: 580px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .rsvp-form-card {
+      background: linear-gradient(150deg, rgba(10, 31, 68, 0.92), rgba(5, 19, 41, 0.96));
+      border: 2px solid var(--gold-primary);
+      border-radius: 24px;
+      padding: clamp(24px, 5vw, 36px) clamp(16px, 4vw, 28px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(212, 175, 55, 0.2);
+      margin-top: 24px;
+      text-align: left;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+      letter-spacing: 0.04em;
+    }
+    .form-label .required-badge {
+      color: #ff7b7b;
+      margin-left: 4px;
+      font-size: 0.85rem;
+    }
+    .form-label .optional-badge {
+      color: #94a3b8;
+      font-size: 0.76rem;
+      font-weight: 400;
+      margin-left: 6px;
+    }
+
+    /* Opciones de asistencia tipo tarjeta táctil */
+    .attendance-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .attendance-option {
+      position: relative;
+      cursor: pointer;
+    }
+    .attendance-option input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .attendance-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 14px 10px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1.5px solid rgba(212, 175, 55, 0.4);
+      border-radius: 14px;
+      text-align: center;
+      transition: all 0.25s ease;
+    }
+    .attendance-box span.opt-icon {
+      font-size: 1.3rem;
+    }
+    .attendance-box span.opt-text {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+    .attendance-option input[type="radio"]:checked + .attendance-box {
+      background: rgba(212, 175, 55, 0.22);
+      border-color: var(--gold-primary);
+      box-shadow: 0 0 18px rgba(212, 175, 55, 0.4);
+      transform: translateY(-2px);
+    }
+    .attendance-option input[type="radio"]:checked + .attendance-box span.opt-text {
+      color: #fff6c9;
+    }
+
+    /* Inputs y Textareas estilizados para móviles */
+    .form-input, .form-textarea {
+      width: 100%;
+      background: rgba(5, 19, 41, 0.8);
+      border: 1.5px solid rgba(212, 175, 55, 0.45);
+      border-radius: 12px;
+      padding: 13px 14px;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.94rem;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+      outline: none;
+    }
+    .form-input:focus, .form-textarea:focus {
+      border-color: var(--gold-primary);
+      box-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+      background: rgba(7, 27, 58, 0.95);
+    }
+    .form-input::placeholder, .form-textarea::placeholder {
+      color: #7b8ba3;
+      font-size: 0.88rem;
+    }
+    .form-textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    /* Mensaje de validación */
+    .form-error-hint {
+      display: none;
+      color: #ff8585;
+      font-size: 0.8rem;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+
+    /* Botón enviar por WhatsApp */
+    .rsvp-btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      color: white;
+      border: none;
+      padding: 16px 24px;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+      transition: all 0.3s ease;
+      margin-top: 10px;
+    }
+    .rsvp-btn-whatsapp:hover, .rsvp-btn-whatsapp:active {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(37, 211, 102, 0.55);
+    }
+
+    /* Footer */
+    .footer {
+      background: #030b17;
+      text-align: center;
+      padding: 30px 16px;
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+      font-size: 0.82rem;
+      color: #94a3b8;
+    }
+    .footer-brand {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.1rem;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    /* Botón flotante para volver arriba */
+    .btn-to-top {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #fff1a6, #c89632);
+      border: none;
+      color: #051329;
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+      z-index: 99;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+    }
+    .btn-to-top.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Canvas para confeti */
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 10000;
+    }
+
+    /* ----------------------------------------------------
+       OPTIMIZACIÓN RESPONSIVE AVANZADA (MÓVILES)
+       ---------------------------------------------------- */
+    @media (max-width: 768px) {
+      .graduate-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .graduate-photo-frame {
+        max-width: 290px;
+      }
+      .photo-gold-border img {
+        height: auto;
+      }
+      .graduate-quote-box {
+        border-left: none;
+        border-top: 3px solid var(--gold-primary);
+        border-radius: 12px;
+      }
+      .countdown-box-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+      }
+      .time-unit-card {
+        padding: 10px 4px;
+      }
+      .time-unit-card strong {
+        font-size: 1.65rem;
+      }
+      .attendance-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .countdown-box-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Canvas para confeti de celebración -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- Elemento de audio con el Vals de Graduación -->
+  <audio id="bgMusic" src="Canción%20de%20Despedida%20Sexto%20Grado%20-%20Un%20Vals%20para%20Recordar%20(Graduación%20Primaria).mp3" loop preload="auto"></audio>
+
+  <!-- ====================================================
+       PORTADA INICIAL (SOBRE DE PRESENTACIÓN FORMAL)
+       ==================================================== -->
+  <section class="cover-screen" id="coverScreen" aria-label="Portada de Invitación">
+    <div class="cover-card">
+      <span class="corner-dec tl">✦</span>
+      <span class="corner-dec tr">✦</span>
+      <span class="corner-dec bl">✦</span>
+      <span class="corner-dec br">✦</span>
+
+      <!-- Imagen de Presentación (Sobre Formal) -->
+      <div class="envelope-container">
+        <img src="imagen%20de%20presentacion.png" alt="Sobre de Invitación Formal" class="envelope-img">
+      </div>
+
+      <div class="cover-pre font-serif">Solemne Invitación</div>
+      <h1 class="cover-title font-script text-gold">Mi Graduación</h1>
+      <div class="cover-name font-royal text-gold">Adriána Zamira</div>
+      <div class="font-serif text-gold-subtle" style="letter-spacing: 0.12em; font-size: 0.9rem; margin-bottom: 8px;">AVALOS SALINAS</div>
+      
+      <p class="cover-desc">
+        Tenemos el honor de invitarle a celebrar este importante acontecimiento y la culminación de su educación primaria.
+      </p>
+
+      <button class="btn-open-lux" id="btnOpenInvite" type="button" aria-label="Abrir invitación">
+        <span>Abrir Invitación</span>
+        <span style="font-size: 1.15rem;">✨</span>
+      </button>
+
+      <div style="font-size: 0.78rem; color: #edd188; margin-top: 14px; letter-spacing: 0.05em;">
+        ✦ Presione para ingresar con música ✦
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       CONTENIDO PRINCIPAL DE LA INVITACIÓN
+       ==================================================== -->
+  <div class="main-invitation" id="mainInvitation">
+    
+    <!-- Barra superior fija con control de música -->
+    <header class="topbar">
+      <a href="#spotlightGraduada" class="topbar-brand">
+        <span>Adriána Zamira</span>
+      </a>
+      <button class="topbar-music-btn" id="btnMusicToggle" type="button" aria-label="Reproducir o pausar música">
+        <span class="sound-bars">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span id="musicBtnLabel">Música activada</span>
+      </button>
+    </header>
+
+    <!-- ====================================================
+         SECTOR DESTACADO: LA GRADUADA (FOTO Y FRASES DE HONOR)
+         ==================================================== -->
+    <section class="spotlight-section" id="spotlightGraduada">
+      <div class="spotlight-container">
+        
+        <div class="honor-subtitle font-serif">✦ Con gran orgullo y bendición ✦</div>
+        <h2 class="honor-title font-script text-gold">Nuestra Graduada</h2>
+        <div class="honor-school font-serif">PROMOCIÓN DE PRIMARIA 2026 · U.E. FEDERICO KOLLE</div>
+
+        <!-- Tarjeta de la Graduada -->
+        <div class="graduate-hero-card">
+          <div class="graduate-layout">
+            
+            <!-- Foto de Adriána con marco de oro y adorno de toga -->
+            <div class="graduate-photo-frame">
+              <div class="toga-badge-ornament" title="Toga de Graduación">
+                <img src="TOGA.png" alt="Toga y Birrete de Graduación">
+              </div>
+              <div class="photo-gold-border">
+                <img src="foto_adriana.png" alt="Adriána Zamira Avalos Salinas - Graduada de Primaria">
+              </div>
+            </div>
+
+            <!-- Información y Frases Emotivas -->
+            <div class="graduate-info">
+              <span class="graduate-badge-pill">
+                <span>✦</span> Graduada de Honor · 2026 <span>✦</span>
+              </span>
+
+              <h1 class="graduate-name-banner font-script text-gold">Adriána Zamira</h1>
+              <span class="graduate-surname">AVALOS SALINAS</span>
+
+              <div class="graduate-quote-box">
+                <p>
+                  “Los grandes sueños no se logran solo con talento, sino con constancia, fe, y el amor incondicional de quienes siempre han creído en mí.”
+                </p>
+              </div>
+
+              <p class="graduate-words">
+                Hoy concluyo una hermosa etapa escolar en la <strong>Unidad Educativa Federico Kolle</strong>. Con profunda gratitud hacia mis queridos padres, maestros y compañeros, me preparo para iniciar con alegría nuevos desafíos y sueños en mi educación secundaria. Su compañía en este día tan significativo será un verdadero honor para mí y toda mi familia.
+              </p>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================================================
+         CUENTA REGRESIVA SOLEMNE
+         ==================================================== -->
+    <section class="countdown-section">
+      <div style="max-width: 700px; margin: 0 auto;">
+        <div class="section-eyebrow font-serif">Esperando el Gran Día</div>
+        <h3 class="font-royal text-gold" style="font-size: clamp(1.8rem, 4vw, 2.6rem);">Cuenta Regresiva</h3>
+        <div class="section-divider-ornament">✧ ✦ ✧</div>
+        
+        <div class="countdown-box-grid">
+          <div class="time-unit-card">
+            <strong id="cdDays">00</strong>
+            <span>Días</span>
+          </div>
+          <div class="time-unit-card">
+            <strong id="cdHours">00</strong>
+            <span>Horas</span>
+          </div>
+          <div class="time-unit-card">
+            <strong id="cdMinutes">00</strong>
+            <span>Minutos</span>
+          </div>
+          <div class="time-unit-card">
+            <strong id="cdSeconds">00</strong>
+            <span>Segundos</span>
+          </div>
+        </div>
+
+        <p class="countdown-date-note" id="countdownStatus">
+          ✦ 4 de Diciembre de 2026 · Acto de Graduación: 10:00 a. m. ✦
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         PROGRAMA (DETALLES DEL EVENTO)
+         ==================================================== -->
+    <section class="events-details-section">
+      <div class="section-header-centered">
+        <div class="section-eyebrow font-serif">Itinerario del Evento</div>
+        <h3 class="section-heading-gold font-royal text-gold">Programa</h3>
+        <div class="section-divider-ornament">✧ ✦ ✧</div>
+      </div>
+
+      <div class="events-grid">
+        <!-- Tarjeta: Acto Solemne -->
+        <div class="event-card-lux">
+          <div>
+            <div class="event-card-header">
+              <div class="event-icon-circle" style="padding: 7px;">
+                <img src="TOGA.png" alt="Toga y Birrete" style="width: 100%; height: 100%; object-fit: contain;">
+              </div>
+              <div>
+                <h4 class="event-card-title">Acto Solemne de Graduación</h4>
+                <span style="font-size: 0.78rem; color: #edd188; letter-spacing: 0.1em; text-transform: uppercase;">Ceremonia Académica</span>
+              </div>
+            </div>
+            <div class="event-card-body">
+              <p><strong>Fecha:</strong> Viernes, 4 de Diciembre de 2026</p>
+              <p><strong>Hora:</strong> 10:00 a. m.</p>
+              <p><strong>Lugar:</strong> Unidad Educativa Federico Kolle</p>
+              <p style="color: #cbd5e1; font-size: 0.88rem;">
+                Acompañemos a Adriána en la entrega de diplomas y el emotivo acto protocolar de colación.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta: Recepción y Festejo -->
+        <div class="event-card-lux">
+          <div>
+            <div class="event-card-header">
+              <div class="event-icon-circle">🥂</div>
+              <div>
+                <h4 class="event-card-title">Recepción y Festejo</h4>
+                <span style="font-size: 0.78rem; color: #edd188; letter-spacing: 0.1em; text-transform: uppercase;">Brindis & Celebración</span>
+              </div>
+            </div>
+            <div class="event-card-body">
+              <p><strong>Fecha:</strong> Viernes, 4 de Diciembre de 2026</p>
+              <p><strong>Hora:</strong> 16:00 (4:00 p. m.)</p>
+              <p><strong>Lugar:</strong> Salón Copa</p>
+              <p><strong>Dirección:</strong> Calle Padilla #45</p>
+              <p style="color: #cbd5e1; font-size: 0.88rem;">
+                Brindaremos y compartiremos un momento inolvidable en honor a este importante logro.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         PADRES, PADRINO Y COLEGIO DE HONOR
+         ==================================================== -->
+    <section class="family-section">
+      <div class="family-container">
+        <div class="section-header-centered">
+          <div class="section-eyebrow font-serif">Con Amor y Eterna Gratitud</div>
+          <h3 class="section-heading-gold font-royal text-gold">Pilares de su Éxito</h3>
+          <div class="section-divider-ornament">✦ 💖 ✦</div>
+          <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto; font-size: 0.92rem;">
+            A quienes con dedicación, sabiduría y apoyo constante hicieron posible este logro.
+          </p>
+        </div>
+
+        <div class="family-grid">
+          <!-- Sus Padres -->
+          <div class="family-card-lux">
+            <span class="family-role-label">Sus Padres</span>
+            <div class="family-person-name">Adrián Avalos Vedia</div>
+            <div style="color: var(--gold-primary); font-size: 1.1rem; margin: 3px 0;">&</div>
+            <div class="family-person-name">Mirza Salinas Castillo</div>
+          </div>
+
+          <!-- Padrinos de Honor -->
+          <div class="family-card-lux">
+            <span class="family-role-label">Padrinos de Honor</span>
+            <div class="family-person-name" style="margin-top: 6px;">Jhoel Salinas Castillo</div>
+            <div style="color: var(--gold-primary); font-size: 1.1rem; margin: 2px 0;">&</div>
+            <div class="family-person-name">Dalia Salinas Castillo</div>
+            <div style="font-size: 0.84rem; color: #cbd5e1; margin-top: 6px;">Acompañamiento, guía y bendición</div>
+          </div>
+
+          <!-- Su Unidad Educativa -->
+          <div class="family-card-lux">
+            <span class="family-role-label">Unidad Educativa</span>
+            <div class="family-person-name" style="margin-top: 8px;">Federico Kolle</div>
+            <div style="font-size: 0.84rem; color: #cbd5e1; margin-top: 6px;">Formación en valores y conocimientos</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         UBICACIÓN EN GOOGLE MAPS
+         ==================================================== -->
+    <section class="location-section">
+      <div class="location-card">
+        <div class="section-eyebrow font-serif">Lugar de Recepción</div>
+        <h3 class="location-name font-royal text-gold">Salón Copa</h3>
+        <p class="location-address">
+          Calle Padilla #45 · Recepción: 4 de Diciembre de 2026 a partir de las 16:00
+        </p>
+
+        <a class="btn-maps" href="https://www.google.com/maps/place/19%C2%B007'12.8%22S+64%C2%B042'01.1%22W/@-19.1202255,-64.702872,17z/data=!3m1!4b1!4m4!3m3!8m2!3d-19.1202255!4d-64.7002971?hl=es&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">
+          <span>📍 Abrir Ubicación en Google Maps</span>
+          <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         CONFIRMACIÓN DE ASISTENCIA INTERACTIVA (RSVP)
+         ==================================================== -->
+    <section class="rsvp-section" id="seccionRsvp">
+      <div class="rsvp-container">
+        <div class="section-eyebrow font-serif">Confirmación de Asistencia</div>
+        <h3 class="font-royal text-gold" style="font-size: clamp(1.9rem, 5vw, 2.8rem); margin-bottom: 8px;">¿Nos Acompañas?</h3>
+        <div class="section-divider-ornament">✧ ✦ ✧</div>
+        <p style="color: #cbd5e1; font-size: 0.94rem; line-height: 1.6; margin-top: 10px;">
+          Por favor, complete el siguiente formulario para enviar su confirmación formal vía WhatsApp:
+        </p>
+
+        <div class="rsvp-form-card">
+          <form id="rsvpForm" onsubmit="event.preventDefault(); enviarConfirmacionWhatsApp();">
+            
+            <!-- 1. Asistencia OBLIGATORIA -->
+            <div class="form-group">
+              <label class="form-label">
+                ¿Asistirá a la graduación? <span class="required-badge">* (Obligatorio)</span>
+              </label>
+              
+              <div class="attendance-grid">
+                <label class="attendance-option" id="lblAsistire">
+                  <input type="radio" name="asistenciaRadio" value="si" id="radioAsistire" required>
+                  <div class="attendance-box">
+                    <span class="opt-icon">✨</span>
+                    <span class="opt-text">Sí, asistiré con gusto</span>
+                  </div>
+                </label>
+
+                <label class="attendance-option" id="lblNoAsistire">
+                  <input type="radio" name="asistenciaRadio" value="no" id="radioNoAsistire" required>
+                  <div class="attendance-box">
+                    <span class="opt-icon">✉️</span>
+                    <span class="opt-text">No podré asistir</span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="form-error-hint" id="errorAsistencia">
+                Por favor, indique si podrá asistir o no.
+              </div>
+            </div>
+
+            <!-- 2. Nombre de los asistentes (OPCIONAL) -->
+            <div class="form-group">
+              <label class="form-label" for="txtNombres">
+                Nombre(s) de quien(es) asistirán <span class="optional-badge">(Opcional)</span>
+              </label>
+              <input type="text" id="txtNombres" class="form-input" placeholder="Ej. Familia Rodríguez / Juan y Carmen">
+            </div>
+
+            <!-- 3. Felicitaciones para la graduada (OPCIONAL) -->
+            <div class="form-group">
+              <label class="form-label" for="txtFelicitaciones">
+                Mensaje de felicitaciones <span class="optional-badge">(Opcional)</span>
+              </label>
+              <textarea id="txtFelicitaciones" class="form-textarea" placeholder="Escriba aquí sus palabras de felicitación para Adriána..."></textarea>
+            </div>
+
+            <!-- 4. Justificación y disculpas si NO asiste (OPCIONAL, condicional) -->
+            <div class="form-group" id="grupoDisculpas" style="display: none;">
+              <label class="form-label" for="txtDisculpas">
+                Motivo o mensaje de disculpa <span class="optional-badge">(Opcional)</span>
+              </label>
+              <textarea id="txtDisculpas" class="form-textarea" placeholder="Exprese si desea el motivo o sus palabras de disculpa..."></textarea>
+            </div>
+
+            <!-- Botón de envío -->
+            <button type="submit" class="rsvp-btn-whatsapp" id="btnEnviarRsvp">
+              <svg style="width:22px;height:22px;fill:currentColor" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.586-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.174.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.145.39-.086s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.392-12.416c-6.627 0-12 5.373-12 12 0 2.158.572 4.184 1.571 5.939l-1.61 5.889 6.044-1.585c1.7 1.011 3.69 1.589 5.823 1.589 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/>
+              </svg>
+              <span>Confirmar por WhatsApp</span>
+            </button>
+
+            <div style="font-size: 0.8rem; color: #94a3b8; text-align: center; margin-top: 14px;">
+              Número de contacto: +591 57433103
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span class="footer-brand">Adriána Zamira</span>
+      <div style="color: var(--gold-primary); font-family: 'Cinzel', serif; font-size: 0.82rem; letter-spacing: 0.14em; margin-bottom: 6px;">
+        AVALOS SALINAS · PROMOCIÓN 2026
+      </div>
+      <div>Un día para atesorar por siempre en el corazón · Con cariño, su familia</div>
+    </footer>
+
+  </div>
+
+  <!-- Botón volver arriba -->
+  <button class="btn-to-top" id="btnToTop" type="button" aria-label="Volver arriba">↑</button>
+
+  <!-- ====================================================
+       SCRIPTS INTERACTIVOS (CUENTA REGRESIVA, CONFETI, RSVP)
+       ==================================================== -->
+  <script>
+    // ----------------------------------------------------
+    // 1. CÁLCULO ACTIVO DE LA CUENTA REGRESIVA
+    // ----------------------------------------------------
+    // El evento principal es el 4 de Diciembre de 2026 a las 10:00 a. m.
+    function getTargetEventDate() {
+      const now = new Date();
+      // 4 de Diciembre de 2026 (mes 11 en JavaScript porque es 0-indexado)
+      let target = new Date(2026, 11, 4, 10, 0, 0);
+
+      // Si la fecha ya pasó respecto al momento actual, proyectar al siguiente periodo
+      if (target.getTime() <= now.getTime()) {
+        target = new Date(now.getFullYear() + (now.getMonth() === 11 && now.getDate() >= 4 ? 1 : 0), 11, 4, 10, 0, 0);
+      }
+      return target;
+    }
+
+    const EVENT_TARGET_DATE = getTargetEventDate();
+
+    const pad = n => String(n).padStart(2, '0');
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = EVENT_TARGET_DATE.getTime() - now;
+      const statusEl = document.getElementById('countdownStatus');
+
+      if (diff <= 0) {
+        document.getElementById('cdDays').textContent = '00';
+        document.getElementById('cdHours').textContent = '00';
+        document.getElementById('cdMinutes').textContent = '00';
+        document.getElementById('cdSeconds').textContent = '00';
+        if (statusEl) {
+          statusEl.textContent = '¡Hoy celebramos este gran triunfo!';
+        }
+        return;
+      }
+
+      const totalSeconds = Math.floor(diff / 1000);
+      const days = Math.floor(totalSeconds / 86400);
+      const hours = Math.floor((totalSeconds % 86400) / 3600);
+      const minutes = Math.floor((totalSeconds % 3600) / 60);
+      const seconds = totalSeconds % 60;
+
+      document.getElementById('cdDays').textContent = days;
+      document.getElementById('cdHours').textContent = pad(hours);
+      document.getElementById('cdMinutes').textContent = pad(minutes);
+      document.getElementById('cdSeconds').textContent = pad(seconds);
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // ----------------------------------------------------
+    // 2. APERTURA DE LA PORTADA E INICIO DE MÚSICA
+    // ----------------------------------------------------
+    const coverScreen = document.getElementById('coverScreen');
+    const mainInvitation = document.getElementById('mainInvitation');
+    const btnOpenInvite = document.getElementById('btnOpenInvite');
+    const bgMusic = document.getElementById('bgMusic');
+    const btnMusicToggle = document.getElementById('btnMusicToggle');
+    const musicBtnLabel = document.getElementById('musicBtnLabel');
+    const btnToTop = document.getElementById('btnToTop');
+
+    btnOpenInvite.addEventListener('click', async () => {
+      // Iniciar música
+      try {
+        await bgMusic.play();
+        btnMusicToggle.classList.remove('paused');
+        musicBtnLabel.textContent = 'Música activada';
+      } catch (err) {
+        btnMusicToggle.classList.add('paused');
+        musicBtnLabel.textContent = 'Activar música';
+      }
+
+      // Disparar confeti sutil de apertura
+      launchCelebrationConfetti();
+
+      // Transición elegante hacia la invitación
+      coverScreen.classList.add('opened');
+      mainInvitation.classList.add('visible');
+
+      // Scroll suave hacia la sección de la graduada
+      setTimeout(() => {
+        const target = document.getElementById('spotlightGraduada');
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 350);
+    });
+
+    // Control Play / Pause de la música
+    btnMusicToggle.addEventListener('click', async () => {
+      if (bgMusic.paused) {
+        try {
+          await bgMusic.play();
+          btnMusicToggle.classList.remove('paused');
+          musicBtnLabel.textContent = 'Música activada';
+        } catch (e) {}
+      } else {
+        bgMusic.pause();
+        btnMusicToggle.classList.add('paused');
+        musicBtnLabel.textContent = 'Música pausada';
+      }
+    });
+
+    // Botón volver arriba
+    window.addEventListener('scroll', () => {
+      btnToTop.classList.toggle('show', window.scrollY > 400);
+    });
+    btnToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ----------------------------------------------------
+    // 3. FORMULARIO INTERACTIVO DE CONFIRMACIÓN POR WHATSAPP
+    // ----------------------------------------------------
+    const radioAsistire = document.getElementById('radioAsistire');
+    const radioNoAsistire = document.getElementById('radioNoAsistire');
+    const grupoDisculpas = document.getElementById('grupoDisculpas');
+    const errorAsistencia = document.getElementById('errorAsistencia');
+
+    radioAsistire.addEventListener('change', () => {
+      if (radioAsistire.checked) {
+        grupoDisculpas.style.display = 'none';
+        errorAsistencia.style.display = 'none';
+      }
+    });
+
+    radioNoAsistire.addEventListener('change', () => {
+      if (radioNoAsistire.checked) {
+        grupoDisculpas.style.display = 'block';
+        errorAsistencia.style.display = 'none';
+      }
+    });
+
+    function enviarConfirmacionWhatsApp() {
+      const asistira = radioAsistire.checked ? 'si' : (radioNoAsistire.checked ? 'no' : null);
+      
+      if (!asistira) {
+        errorAsistencia.style.display = 'block';
+        return;
+      }
+
+      const nombres = document.getElementById('txtNombres').value.trim();
+      const felicitaciones = document.getElementById('txtFelicitaciones').value.trim();
+      const disculpas = document.getElementById('txtDisculpas').value.trim();
+
+      let textoMensaje = '';
+
+      if (asistira === 'si') {
+        textoMensaje += '¡Hola! Confirmo mi asistencia a la Graduación de Adriána Zamira.\n\n';
+        if (nombres) {
+          textoMensaje += `*Asistente(s):* ${nombres}\n`;
+        }
+        if (felicitaciones) {
+          textoMensaje += `*Felicitaciones:* ${felicitaciones}\n`;
+        }
+        textoMensaje += '\n¡Muchas gracias por la invitación y nos vemos en la celebración!';
+      } else {
+        textoMensaje += '¡Hola! Agradezco de corazón la invitación, pero lamentablemente no podré asistir a la Graduación de Adriána Zamira.\n\n';
+        if (nombres) {
+          textoMensaje += `*Nombre(s):* ${nombres}\n`;
+        }
+        if (disculpas) {
+          textoMensaje += `*Motivo / Disculpas:* ${disculpas}\n`;
+        }
+        if (felicitaciones) {
+          textoMensaje += `*Felicitaciones:* ${felicitaciones}\n`;
+        }
+        textoMensaje += '\n¡Le deseo a Adriána el mayor de los éxitos y bendiciones en este gran logro!';
+      }
+
+      const urlWhatsApp = `https://wa.me/59157433103?text=${encodeURIComponent(textoMensaje)}`;
+      window.open(urlWhatsApp, '_blank');
+    }
+
+    // ----------------------------------------------------
+    // 4. MOTOR DE CONFETI NATIVO LIGERO
+    // ----------------------------------------------------
+    function launchCelebrationConfetti() {
+      const canvas = document.getElementById('confettiCanvas');
+      const ctx = canvas.getContext('2d');
+      let width = canvas.width = window.innerWidth;
+      let height = canvas.height = window.innerHeight;
+
+      const colors = ['#ffd700', '#f4d995', '#c89632', '#ffffff', '#e0b04a'];
+      const particles = [];
+      const particleCount = 110;
+
+      for (let i = 0; i < particleCount; i++) {
+        particles.push({
+          x: width / 2 + (Math.random() - 0.5) * 180,
+          y: height / 2 + (Math.random() - 0.5) * 80,
+          vx: (Math.random() - 0.5) * 16,
+          vy: (Math.random() - 0.8) * 16 - 3,
+          size: Math.random() * 8 + 4,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rotation: Math.random() * 360,
+          rotSpeed: (Math.random() - 0.5) * 7,
+          gravity: 0.3,
+          drag: 0.98,
+          opacity: 1
+        });
+      }
+
+      let animationFrame;
+      let startTime = Date.now();
+
+      function render() {
+        ctx.clearRect(0, 0, width, height);
+        let active = false;
+
+        particles.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.vx *= p.drag;
+          p.vy *= p.drag;
+          p.rotation += p.rotSpeed;
+
+          if (Date.now() - startTime > 1800) {
+            p.opacity -= 0.015;
+          }
+
+          if (p.opacity > 0 && p.y < height + 40) {
+            active = true;
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate((p.rotation * Math.PI) / 180);
+            ctx.fillStyle = p.color;
+            ctx.globalAlpha = Math.max(0, p.opacity);
+            ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+            ctx.restore();
+          }
+        });
+
+        if (active) {
+          animationFrame = requestAnimationFrame(render);
+        } else {
+          ctx.clearRect(0, 0, width, height);
+          cancelAnimationFrame(animationFrame);
+        }
+      }
+
+      render();
+    }
+  </script>
+</body>
+</html>

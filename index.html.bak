@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b3a">
+  <meta name="description" content="Acompáñanos a celebrar la graduación de primaria de Adriána Zamira Avalos Salinas.">
+  <title>Graduación de Adriána Zamira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#071b3a;--blue:#102c57;--gold:#c99a42;--cream:#fbf8f1;--ink:#18243a;--muted:#687386}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}button,a{font:inherit}a{color:inherit}.cover{min-height:100svh;position:relative;display:grid;place-items:center;padding:28px;background:#071b3a url('imagen%20de%20presentacion.png') center/cover no-repeat;isolation:isolate}.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,14,34,.08),rgba(4,14,34,.12) 48%,rgba(4,14,34,.72));z-index:-1}.cover-inner{position:absolute;bottom:clamp(32px,7vh,68px);text-align:center;color:white;animation:rise .9s both}.cover-kicker{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:#f5d99f}.cover-title{font:500 clamp(2.2rem,8vw,4.8rem)/1.08 'Playfair Display',serif;margin:12px 0 22px;text-shadow:0 2px 20px #071b3a}.open-btn,.gold-btn{border:0;border-radius:999px;background:linear-gradient(135deg,#f4d995,#c99a42);color:#17213a;padding:15px 25px;font-weight:700;letter-spacing:.04em;cursor:pointer;box-shadow:0 10px 26px #071b3a45;transition:transform .2s,box-shadow .2s}.open-btn:hover,.gold-btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px #071b3a60}.open-btn span{margin-left:8px}.hint{font-size:.8rem;color:#fff9;margin-top:13px}.invitation{display:none;overflow:hidden}.invitation.open{display:block;animation:rise .7s both}.topbar{position:fixed;z-index:5;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:13px max(20px,calc((100vw - 1100px)/2));background:#071b3ad9;color:white;backdrop-filter:blur(12px)}.brand{font:italic 1.2rem 'Playfair Display',serif;color:#f1d28f}.music-btn{border:1px solid #f1d28f7a;border-radius:99px;background:#ffffff10;color:white;padding:9px 13px;cursor:pointer;font-size:.8rem}.hero{min-height:90vh;display:grid;place-items:center;text-align:center;padding:120px 20px 70px;background:radial-gradient(ellipse at 70% 15%,#d7bc8260,transparent 34%),linear-gradient(140deg,#071b3a,#102c57 65%,#071b3a);color:white;position:relative}.hero:after{content:"✦";position:absolute;right:12%;top:23%;font-size:2rem;color:#e4c176;opacity:.7}.hero-content{max-width:760px}.eyebrow{letter-spacing:.26em;text-transform:uppercase;font-size:.72rem;color:#efce85}.hero h1{font:500 clamp(2.7rem,9vw,6.8rem)/.98 'Playfair Display',serif;margin:21px 0;color:#fff8e9}.hero h1 span{display:block;font-style:italic;color:#e5c57c;font-size:.64em;margin-top:14px}.hero p{max-width:550px;margin:24px auto;color:#e7e9ef;line-height:1.8}.rule{display:flex;align-items:center;gap:13px;justify-content:center;color:#ddb85f;font-size:1.2rem}.rule:before,.rule:after{content:"";width:54px;height:1px;background:#ddb85f80}.section{padding:85px 20px}.section-inner{max-width:980px;margin:auto}.section-title{text-align:center;font:500 clamp(2rem,5vw,3rem) 'Playfair Display',serif;color:var(--navy);margin:0 0 14px}.section-sub{text-align:center;color:var(--muted);margin:0 auto 42px;max-width:580px;line-height:1.7}.countdown-section{background:#f1eadb}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:640px;margin:0 auto}.timebox{background:white;border:1px solid #e3d5b7;border-radius:14px;padding:20px 8px;text-align:center;box-shadow:0 8px 24px #17213a08}.timebox strong{display:block;font:600 clamp(1.8rem,6vw,3rem) 'Playfair Display',serif;color:var(--navy)}.timebox span{display:block;margin-top:5px;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.count-note{text-align:center;color:var(--muted);font-size:.82rem;margin:18px 0 0}.details-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:white;border:1px solid #ece5d8;border-radius:18px;padding:27px;box-shadow:0 10px 30px #17213a08}.card-icon{font-size:1.4rem;color:var(--gold)}.card h3{font:600 1.35rem 'Playfair Display',serif;color:var(--navy);margin:12px 0 9px}.card p{line-height:1.7;color:var(--muted);margin:5px 0}.card strong{color:var(--ink)}.family{background:var(--navy);color:white}.family .section-title{color:#fff8e9}.family .section-sub{color:#d4dbe6}.family-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.family-card{text-align:center;padding:25px 12px;border:1px solid #ffffff22;border-radius:15px;background:#ffffff08}.family-card span{font-size:.7rem;letter-spacing:.17em;text-transform:uppercase;color:#e8c879}.family-card p{font:500 1.2rem 'Playfair Display',serif;line-height:1.5;margin:12px 0 0}.photo-section{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}.photo-wrap{height:470px;position:relative;display:grid;place-items:end center;background:radial-gradient(ellipse at 50% 75%,#d8c49b 0,transparent 64%);overflow:hidden}.photo-wrap img{height:100%;max-width:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 14px 22px #102c5730)}.photo-copy h2{font:500 clamp(2rem,5vw,3.3rem)/1.12 'Playfair Display',serif;color:var(--navy);margin:0 0 20px}.photo-copy p{line-height:1.9;color:var(--muted)}.quote{font:italic 1.2rem/1.7 'Playfair Display',serif;color:#8a682d;border-left:2px solid var(--gold);padding-left:18px;margin-top:25px}.venue{background:#f1eadb;text-align:center}.venue-name{font:600 1.55rem 'Playfair Display',serif;color:var(--navy);margin:0}.venue-address{color:var(--muted);line-height:1.7;margin:8px 0 22px}.venue-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.outline-btn{display:inline-block;border:1px solid #102c57;border-radius:99px;color:var(--navy);text-decoration:none;padding:13px 20px;font-weight:600;transition:.2s}.outline-btn:hover{background:var(--navy);color:white}.rsvp{text-align:center;background:linear-gradient(145deg,#102c57,#071b3a);color:white}.rsvp .section-title{color:#fff8e9}.rsvp .section-sub{color:#d4dbe6}.rsvp .gold-btn{text-decoration:none;display:inline-block}.rsvp small{display:block;margin-top:16px;color:#c3cad7}.footer{background:#06152c;color:#c5ccda;text-align:center;padding:27px 18px;font-size:.78rem}.footer .brand{display:block;margin-bottom:7px}.to-top{position:fixed;right:17px;bottom:17px;border:none;border-radius:50%;width:43px;height:43px;color:var(--navy);background:#f1d28f;box-shadow:0 5px 16px #071b3a33;cursor:pointer;opacity:0;pointer-events:none;transition:.2s}.to-top.show{opacity:1;pointer-events:auto}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@media(max-width:700px){.cover{background-position:52% center}.cover-inner{bottom:37px}.topbar{padding:11px 16px}.hero{min-height:82vh}.section{padding:68px 18px}.details-grid{grid-template-columns:1fr}.family-grid{grid-template-columns:1fr}.family-card{padding:19px}.photo-section{grid-template-columns:1fr;gap:20px}.photo-wrap{height:350px;order:2}.photo-copy{order:1;text-align:center}.photo-copy .quote{text-align:left}.countdown{gap:7px}.timebox{padding:16px 4px}.timebox span{font-size:.58rem}.countdown-section{padding-top:60px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <main>
+    <section class="cover" id="portada" aria-label="Portada de la invitación">
+      <div class="cover-inner">
+        <div class="cover-kicker">Una nueva etapa comienza</div>
+        <div class="cover-title">Estás invitado</div>
+        <button class="open-btn" id="openInvite" type="button">Abrir invitación <span>✦</span></button>
+        <div class="hint">Presiona para descubrir todos los detalles</div>
+      </div>
+    </section>
+
+    <div class="invitation" id="invitation">
+      <header class="topbar"><a class="brand" href="#inicio" style="text-decoration:none">A.Z.</a><button class="music-btn" id="musicToggle" type="button" aria-label="Pausar música">♫ Música: activada</button></header>
+      <audio id="music" src="Canción%20de%20Despedida%20Sexto%20Grado%20-%20Un%20Vals%20para%20Recordar%20(Graduación%20Primaria).mp3" loop preload="auto"></audio>
+
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <div class="eyebrow">Con mucha alegría te invitamos a celebrar</div>
+          <div class="rule" style="margin-top:25px">✦</div>
+          <h1>Adriána Zamira <span>Avalos Salinas</span></h1>
+          <p>Con orgullo y el corazón lleno de sueños, culmina una hermosa etapa de su vida. Acompáñanos a celebrar su graduación de primaria.</p>
+          <div class="eyebrow">Promoción de primaria · 2026</div>
+        </div>
+      </section>
+
+      <section class="section countdown-section">
+        <div class="section-inner">
+          <h2 class="section-title">La cuenta regresiva</h2>
+          <p class="section-sub">Cada día nos acerca a una celebración inolvidable.</p>
+          <div class="countdown" aria-label="Cuenta regresiva al acto de graduación">
+            <div class="timebox"><strong id="days">—</strong><span>Días</span></div><div class="timebox"><strong id="hours">—</strong><span>Horas</span></div><div class="timebox"><strong id="minutes">—</strong><span>Minutos</span></div><div class="timebox"><strong id="seconds">—</strong><span>Segundos</span></div>
+          </div>
+          <p class="count-note" id="countNote">Acto de graduación · 4 de noviembre · 10:00</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner">
+          <h2 class="section-title">Celebremos juntos</h2>
+          <p class="section-sub">Tu presencia hará aún más especial este momento tan importante.</p>
+          <div class="details-grid">
+            <article class="card"><div class="card-icon">✧</div><h3>Acto de graduación</h3><p><strong>4 de noviembre · 10:00 a. m.</strong></p><p>Unidad Educativa Federico Kolle</p></article>
+            <article class="card"><div class="card-icon">❋</div><h3>Recepción</h3><p><strong>4 de noviembre · 16:00</strong></p><p>Salón Copa<br>Calle Padilla #45</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section family">
+        <div class="section-inner">
+          <h2 class="section-title">Con amor y gratitud</h2>
+          <p class="section-sub">Este logro también pertenece a quienes la acompañaron en cada paso.</p>
+          <div class="family-grid">
+            <div class="family-card"><span>Sus papás</span><p>Adrián Avalos Vedia<br>Mirza Salinas Castillo</p></div>
+            <div class="family-card"><span>Su padrino</span><p>Jhoel Salinas Castillo</p></div>
+            <div class="family-card"><span>Su colegio</span><p>Unidad Educativa<br>Federico Kolle</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner photo-section">
+          <div class="photo-wrap"><img src="foto_adriana.png" alt="Adriána Zamira, nuestra graduada"></div>
+          <div class="photo-copy"><div class="eyebrow" style="color:#98712e">Un sueño que comienza</div><h2>Con esfuerzo, alegría y muchos sueños por cumplir</h2><p>Hoy termina una etapa llena de aprendizajes, amistades y recuerdos. Mañana empieza una nueva aventura. Gracias por ser parte de este camino y por acompañarnos en este día tan especial.</p><div class="quote">“Los grandes sueños comienzan con pequeños pasos.”</div></div>
+        </div>
+      </section>
+
+      <section class="section venue">
+        <div class="section-inner"><h2 class="section-title">Nos encontramos en</h2><p class="venue-name">Salón Copa</p><p class="venue-address">Calle Padilla #45<br>Recepción · 4 de noviembre · 16:00</p><div class="venue-actions"><a class="outline-btn" href="https://www.google.com/maps/place/19%C2%B007'12.8%22S+64%C2%B042'01.1%22W/@-19.1202255,-64.702872,17z/data=!3m1!4b1!4m4!3m3!8m2!3d-19.1202255!4d-64.7002971?hl=es&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">⌖ Ver ubicación en Google Maps</a></div></div>
+      </section>
+
+      <section class="section rsvp">
+        <div class="section-inner"><h2 class="section-title">¿Nos acompañas?</h2><p class="section-sub">Por favor, confirma tu asistencia. ¡Será una alegría contar contigo!</p><a class="gold-btn" id="whatsappLink" href="#" target="_blank" rel="noopener">Confirmar por WhatsApp&nbsp; ↗</a><small>Al número +591 57433103</small></div>
+      </section>
+      <footer class="footer"><span class="brand">Adriána Zamira</span>Un día para recordar siempre · Con cariño, su familia</footer>
+    </div>
+  </main>
+  <button class="to-top" id="toTop" type="button" aria-label="Volver arriba">↑</button>
+  <script>
+    // Cambia el año si el evento será en otra fecha: el día y el mes vienen de la invitación.
+    const EVENT_YEAR = 2026;
+    const EVENT_DATE = new Date(EVENT_YEAR, 10, 4, 10, 0, 0); // Noviembre es el mes 10.
+    const openButton = document.getElementById('openInvite');
+    const invitation = document.getElementById('invitation');
+    const music = document.getElementById('music');
+    const musicToggle = document.getElementById('musicToggle');
+    openButton.addEventListener('click', async () => {
+      document.getElementById('portada').hidden = true;
+      invitation.classList.add('open');
+      window.scrollTo(0, 0);
+      try { await music.play(); musicToggle.textContent = '♫ Música: activada'; musicToggle.setAttribute('aria-label', 'Pausar música'); }
+      catch { musicToggle.textContent = '♫ Reproducir música'; musicToggle.setAttribute('aria-label', 'Reproducir música'); }
+    });
+    musicToggle.addEventListener('click', async () => {
+      if (music.paused) { try { await music.play(); } catch {} }
+      else music.pause();
+      const playing = !music.paused;
+      musicToggle.textContent = playing ? '♫ Música: activada' : '♫ Música: pausada';
+      musicToggle.setAttribute('aria-label', playing ? 'Pausar música' : 'Reproducir música');
+    });
+    const pad = n => String(n).padStart(2, '0');
+    function updateCountdown() {
+      const diff = EVENT_DATE.getTime() - Date.now();
+      if (diff <= 0) {
+        ['days','hours','minutes','seconds'].forEach(id => document.getElementById(id).textContent = '00');
+        document.getElementById('countNote').textContent = diff > -86400000 ? '¡Hoy celebramos este gran momento!' : '¡Gracias por ser parte de este día tan especial!';
+        return;
+      }
+      const seconds = Math.floor(diff / 1000);
+      document.getElementById('days').textContent = Math.floor(seconds / 86400);
+      document.getElementById('hours').textContent = pad(Math.floor(seconds % 86400 / 3600));
+      document.getElementById('minutes').textContent = pad(Math.floor(seconds % 3600 / 60));
+      document.getElementById('seconds').textContent = pad(seconds % 60);
+    }
+    updateCountdown(); setInterval(updateCountdown, 1000);
+    const message = encodeURIComponent('¡Hola! Confirmo mi asistencia a la graduación de Adriána Zamira.');
+    document.getElementById('whatsappLink').href = `https://wa.me/59157433103?text=${message}`;
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 500));
+    toTop.addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+  </script>
+</body>
+</html>
